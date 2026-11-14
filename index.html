@@ -35,29 +35,32 @@
       </div>
       <div>
         <h1>Politique de confidentialité</h1>
-        <p class="subtitle">Jellyfin VLC Bridge · Mise à jour du 23 juillet 2026</p>
+        <p class="subtitle">Jellyfin VLC Bridge · Mise à jour du 14 novembre 2026</p>
       </div>
     </header>
 
     <article>
       <h2>Résumé</h2>
-      <p><strong>Jellyfin VLC Bridge traite uniquement les informations nécessaires à son fonctionnement sur l’appareil de l’utilisateur.</strong> Le développeur ne collecte, ne conserve, ne vend et ne partage aucune donnée personnelle.</p>
+      <p><strong>Jellyfin VLC Bridge traite uniquement les informations nécessaires à son fonctionnement sur l'appareil de l'utilisateur.</strong> Le développeur ne collecte, ne conserve, ne vend et ne partage aucune donnée personnelle.</p>
 
       <h2>Informations traitées localement</h2>
-      <p>Lorsque l’utilisateur consulte une fiche vidéo Jellyfin, l’extension examine l’adresse de la page et la présence des commandes de lecture afin d’afficher le bouton « Lire avec VLC ». Après un clic explicite, elle transmet l’identifiant technique du média et les choix de lecture au programme Jellyfin VLC Bridge installé sur le même ordinateur, grâce à la messagerie native de Chrome. Le programme renvoie localement les titres, durées et positions de reprise nécessaires à l’aperçu de la liste de lecture.</p>
-      <p>Ces opérations peuvent relever des catégories « activité de navigation Web » et « contenu du site Web » dans les déclarations du Chrome Web Store. Elles sont limitées à la page Jellyfin en cours, restent locales et servent exclusivement à la fonctionnalité demandée par l’utilisateur.</p>
+      <p>Lorsque l'utilisateur consulte une fiche vidéo Jellyfin, l'extension examine l'adresse de la page et la présence des commandes de lecture afin d'afficher le bouton « Lire avec VLC ». Après un clic explicite, elle transmet l'identifiant technique du média et les choix de lecture au programme Jellyfin VLC Bridge installé sur le même ordinateur, grâce à la messagerie native de Chrome. Le programme renvoie localement les titres, durées et positions de reprise nécessaires à l'aperçu de la liste de lecture.</p>
+      <p>Si l'utilisateur active explicitement l'option « Retenir ces choix », l'application compagnon enregistre uniquement, sur cet ordinateur, le choix entre reprise et redémarrage ainsi que l'étendue préférée pour chaque type de contenu. Ces préférences ne contiennent ni jeton Jellyfin, ni historique de lecture, ni titre de média, et ne sont pas transmises au développeur.</p>
+      <p>La préférence de langue (<code>auto</code>, <code>fr</code> ou <code>en</code>) est elle aussi conservée uniquement dans le profil Windows local. Elle ne contient aucune donnée personnelle et n’est envoyée à aucun service.</p>
+      <p>Le centre de contrôle peut créer, uniquement à la demande de l’utilisateur, un paquet d’assistance ZIP enregistré à l’emplacement choisi. Il contient un état technique et une copie limitée des journaux récents. Avant l’enregistrement, l’application retire les jetons, identifiants Jellyfin, adresses de serveur et chemins Windows personnels connus. Ce fichier n’est jamais envoyé automatiquement : l’utilisateur décide seul de le conserver ou de le joindre à une demande d’assistance.</p>
+      <p>Ces opérations peuvent relever des catégories « activité de navigation Web » et « contenu du site Web » dans les déclarations du Chrome Web Store. Elles sont limitées à la page Jellyfin en cours, restent locales et servent exclusivement à la fonctionnalité demandée par l'utilisateur.</p>
 
       <h2>Communication avec Jellyfin</h2>
-      <p>L’application compagnon communique avec le serveur Jellyfin choisi et configuré par l’utilisateur afin d’obtenir le flux du média et de synchroniser la progression. Ce serveur n’est ni fourni ni contrôlé par le développeur de l’extension. Les informations de connexion sont gérées séparément par l’application locale.</p>
+      <p>L'application compagnon communique avec le serveur Jellyfin choisi et configuré par l'utilisateur afin d'obtenir le flux du média et de synchroniser la progression. Ce serveur n'est ni fourni ni contrôlé par le développeur de l'extension. Les informations de connexion sont gérées séparément par l'application locale.</p>
 
       <h2>Absence de collecte par le développeur</h2>
-      <p>L’extension ne contient aucun système publicitaire, outil d’analyse, traceur ou service de télémétrie. Elle n’envoie aucune information au développeur et ne transfère aucune donnée à un service publicitaire ou à un autre tiers. Elle ne vend aucune donnée et ne les utilise pas pour établir un profil, déterminer une solvabilité ou proposer de la publicité.</p>
+      <p>L'extension ne contient aucun système publicitaire, outil d'analyse, traceur ou service de télémétrie. Elle n'envoie aucune information au développeur et ne transfère aucune donnée à un service publicitaire ou à un autre tiers. Elle ne vend aucune donnée et ne les utilise pas pour établir un profil, déterminer une solvabilité ou proposer de la publicité.</p>
 
       <h2>Conservation et suppression</h2>
-      <p>L’extension ne conserve pas d’historique de navigation ni de copie du contenu Jellyfin. Les informations affichées dans l’aperçu restent en mémoire uniquement pendant l’ouverture de la fenêtre de lecture. Sa suppression arrête immédiatement son accès aux pages Jellyfin. Les informations enregistrées par l’application compagnon peuvent être supprimées avec le désinstallateur Jellyfin VLC Bridge.</p>
+      <p>L'extension ne conserve pas d'historique de navigation ni de copie du contenu Jellyfin. Les informations affichées dans l'aperçu restent en mémoire uniquement pendant l'ouverture de la fenêtre de lecture. Sa suppression arrête immédiatement son accès aux pages Jellyfin. Les préférences facultatives et les autres informations enregistrées par l'application compagnon peuvent être supprimées en choisissant la désinstallation complète de Jellyfin VLC Bridge.</p>
 
       <h2>Modifications</h2>
-      <p>Cette politique sera mise à jour si le fonctionnement de l’extension ou son utilisation des données change.</p>
+      <p>Cette politique sera mise à jour si le fonctionnement de l'extension ou son utilisation des données change.</p>
     </article>
 
     <footer>Jellyfin VLC Bridge est un projet indépendant.</footer>
