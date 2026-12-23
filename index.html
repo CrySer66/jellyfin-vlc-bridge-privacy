@@ -35,7 +35,7 @@
       </div>
       <div>
         <h1>Politique de confidentialité</h1>
-        <p class="subtitle">Jellyfin VLC Bridge · Mise à jour du 14 novembre 2026</p>
+        <p class="subtitle">Jellyfin VLC Bridge · Mise à jour du 23 décembre 2026</p>
       </div>
     </header>
 
@@ -45,6 +45,7 @@
 
       <h2>Informations traitées localement</h2>
       <p>Lorsque l'utilisateur consulte une fiche vidéo Jellyfin, l'extension examine l'adresse de la page et la présence des commandes de lecture afin d'afficher le bouton « Lire avec VLC ». Après un clic explicite, elle transmet l'identifiant technique du média et les choix de lecture au programme Jellyfin VLC Bridge installé sur le même ordinateur, grâce à la messagerie native de Chrome. Le programme renvoie localement les titres, durées et positions de reprise nécessaires à l'aperçu de la liste de lecture.</p>
+      <p>À partir de l’extension 1.10.0, l’ouverture du panneau dans Chrome demande au Bridge un diagnostic local. Le Bridge vérifie la connexion au serveur Jellyfin configuré et la présence de VLC. Seuls la version du Bridge et des indicateurs d’état retournent au panneau, sans adresse de serveur, nom de compte ni jeton.</p>
       <p>Si l'utilisateur active explicitement l'option « Retenir ces choix », l'application compagnon enregistre uniquement, sur cet ordinateur, le choix entre reprise et redémarrage ainsi que l'étendue préférée pour chaque type de contenu. Ces préférences ne contiennent ni jeton Jellyfin, ni historique de lecture, ni titre de média, et ne sont pas transmises au développeur.</p>
       <p>La préférence de langue (<code>auto</code>, <code>fr</code> ou <code>en</code>) est elle aussi conservée uniquement dans le profil Windows local. Elle ne contient aucune donnée personnelle et n’est envoyée à aucun service.</p>
       <p>Le centre de contrôle peut créer, uniquement à la demande de l’utilisateur, un paquet d’assistance ZIP enregistré à l’emplacement choisi. Il contient un état technique et une copie limitée des journaux récents. Avant l’enregistrement, l’application retire les jetons, identifiants Jellyfin, adresses de serveur et chemins Windows personnels connus. Ce fichier n’est jamais envoyé automatiquement : l’utilisateur décide seul de le conserver ou de le joindre à une demande d’assistance.</p>
